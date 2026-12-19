@@ -3,4 +3,3 @@
 - 🌱 I’m learning how to connect AI agents to tools with MCP.
 - 🤝 I’d love to collaborate on cross-platform apps and games.
 - 📫 Find me on [LinkedIn](https://www.linkedin.com/in/karthikpyata/) or [YouTube](https://www.youtube.com/@itskarthikplays).
-- ⚡ I built CapFit so you can claim territory just by going for a walk.
