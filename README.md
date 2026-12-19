@@ -1,10 +1,6 @@
-- 👋 Hi, I’m @Karthikplays
-- 👀 I’m interested in Games and Problem Desgin
-- 🌱 I’m currently learning JS,React,flutter,java.....
-- 💞️ I’m looking to collaborate on Cross platform mobile dev apps
-- 📫 How to reach me:Find me  at @itskarthikplays in YT
-- ⚡ Fun fact: I'm inactive 
-<!---
-Karthikplays/Karthikplays is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👋 Hi, I’m Karthik (@karthikplays), a CS student at JNTUH.
+- 👀 I’m into games, AI agents, and designing coding challenges.
+- 🌱 I’m learning how to connect AI agents to tools with MCP.
+- 🤝 I’d love to collaborate on cross-platform apps and games.
+- 📫 Find me on [LinkedIn](https://www.linkedin.com/in/karthikpyata/) or [YouTube](https://www.youtube.com/@itskarthikplays).
+- ⚡ I built CapFit so you can claim territory just by going for a walk.
